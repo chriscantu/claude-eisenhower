@@ -93,3 +93,5 @@ Every code review MUST validate against the following principles from
 **Structure:**
 - New files go where `docs/STRUCTURE.md` says — check the decision tree before creating anything
 - Project docs (PRINCIPLES, STRUCTURE, CONNECTORS) live in `docs/`, not repo root
+
+@STANDARDS.md
